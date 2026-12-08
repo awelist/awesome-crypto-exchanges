@@ -47,6 +47,7 @@
 - **[CoinGecko](https://www.coingecko.com/)** - Provides comprehensive data on cryptocurrency prices, volumes, and market capitalization.
 - **[CoinMarketCap](https://coinmarketcap.com/)** - A widely used platform for tracking cryptocurrency prices and market data.
 - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for derivatives positioning, DEX flow, arbitrage, narratives, and sentiment.
+- [IMBA Wallet](https://imbawallet.com/) - Multi-chain crypto spending platform (USDT TRC-20/TON, TON, BTC) with 3-D Secure virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, 20,000+ gift cards, Telegram Mini App, and MIT-licensed Ed25519 Agent API/MCP.
 
 ## Educational Resources
 
