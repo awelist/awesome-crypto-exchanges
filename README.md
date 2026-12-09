@@ -47,6 +47,7 @@
 - **[CoinGecko](https://www.coingecko.com/)** - Provides comprehensive data on cryptocurrency prices, volumes, and market capitalization.
 - **[CoinMarketCap](https://coinmarketcap.com/)** - A widely used platform for tracking cryptocurrency prices and market data.
 - **[Sharpe](https://www.sharpe.ai/)** - AI-driven crypto trading intelligence for derivatives positioning, DEX flow, arbitrage, narratives, and sentiment.
+- **[XMRList Where to Buy Monero](https://xmrlist.com/buy-monero)** - A daily-updated list of exchanges with a live XMR market, no-KYC swap services and a log of Monero delistings, with privacy-coin rules by country.
 
 ## Educational Resources
 
