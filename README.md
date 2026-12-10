@@ -53,6 +53,7 @@
 - **[Investopedia's Guide to Cryptocurrency Exchanges](https://www.investopedia.com/best-crypto-exchanges-5071855)** - An in-depth guide covering the basics of cryptocurrency exchanges and how to choose one.
 - **[CoinDesk Learn](https://www.coindesk.com/learn/)** - Offers articles and tutorials on various aspects of cryptocurrency trading and exchanges.
 - **[Binance Academy](https://academy.binance.com/)** - Provides educational content on blockchain, cryptocurrencies, and trading strategies.
+- **[Desk Notes: Crypto Exchange Checklists](https://pautadesk.xyz/guides/before-you-sign-up/)** - A practical checklist for evaluating a crypto exchange before opening an account, covering jurisdiction, fees, custody, security, and withdrawal controls.
 
 ## Community and Forums
 
