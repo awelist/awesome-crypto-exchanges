@@ -34,6 +34,7 @@
 - **[Uniswap](https://uniswap.org/)** - A leading decentralized exchange on the Ethereum blockchain, enabling peer-to-peer trading of ERC-20 tokens.
 - **[SushiSwap](https://sushi.com/)** - A community-driven DEX offering features like staking and yield farming.
 - **[PancakeSwap](https://pancakeswap.finance/)** - A popular DEX on the Binance Smart Chain, known for its low fees and diverse token offerings.
+- **[Bitpont](https://www.bitpont.com/swap/)** - A decentralized swap interface for checking estimated output, fees and minimum received before wallet approval.
 
 ## Security Practices
 
